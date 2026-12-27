@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1073819666718",
+    "project_id": "thegain-56561",
+    "storage_bucket": "thegain-56561.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1073819666718:android:f236a71a9198d95764210f",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMxZrB3YSlzcSCujdZvG5rfHRgSpwUAf0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
